@@ -1,0 +1,8 @@
+- [ ] Song selection
+- [ ] Play a song and based on their timing on the keys see how they're doing
+   - [ ] Score
+   - [ ] Meter
+   - [ ] General top scores scoreboard
+- [ ] Restart/pause a game
+- [ ] Mute the page
+- [ ] Instructions on how to play
