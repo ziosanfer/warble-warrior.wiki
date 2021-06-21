@@ -1,1 +1,1 @@
-Info
+Welcome to Warble Warrior where you try to become the Warbliest Warrior in all the land. 
